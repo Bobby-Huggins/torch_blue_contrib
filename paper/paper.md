@@ -1,5 +1,5 @@
 ---
-title: 'torch_bayesian: A Flexible Python Package for Bayesian Neural Networks in PyTorch'
+title: torch_bayesian: A Flexible Python Package for Bayesian Neural Networks in PyTorch
 tags:
     - Python
     - Bayesian Neural Networks
