@@ -48,7 +48,7 @@ class VIReturn(Tensor):
 
     @staticmethod
     def from_tensor(input_: Tensor, log_probs: Optional[Tensor]) -> "VIReturn":
-        """
+        r"""
         Turn a torch.Tensor into a VIReturn.
 
         This is an inplace operation and does not copy data.
@@ -58,7 +58,7 @@ class VIReturn(Tensor):
         input_: Tensor
             The Tensor to convert.
         log_probs: Optional[Tensor]
-            The log probabilities to attach to input_.
+            The log probabilities to attach to input\_.
 
         Returns
         -------

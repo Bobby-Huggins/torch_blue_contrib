@@ -6,10 +6,12 @@ from .quiet import BasicQuietPrior
 from .uniform import UniformPrior
 
 NonBayesian = UniformPrior
+MFNormalPrior = MeanFieldNormalPrior
 
 __all__ = [
     "BasicQuietPrior",
     "MeanFieldNormalPrior",
+    "MFNormalPrior",
     "NonBayesian",
     "Prior",
     "UniformPrior",

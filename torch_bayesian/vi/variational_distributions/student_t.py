@@ -10,12 +10,14 @@ from torch_bayesian.vi import _globals
 from .base import VariationalDistribution
 
 
-class StudentTVarDist(VariationalDistribution):
+class MeanFieldStudentTVarDist(VariationalDistribution):
     """
     Variational distribution of independent Student's t-distributions.
 
     Defines a variational Student's t-distribution with initial mean zero. Learnable
     parameters are mean and log_scale; degrees_of_freedom can be provided but is fixed.
+
+    Alias: MFStudentTVarDist
 
     Parameters
     ----------

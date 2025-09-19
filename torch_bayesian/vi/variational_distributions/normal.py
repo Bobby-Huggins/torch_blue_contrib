@@ -17,6 +17,13 @@ class MeanFieldNormalVarDist(VariationalDistribution):
     deviation. This is often the default assumption for BNNs.
 
     This distribution's variational parameters are `mean` and `log_std`.
+
+    Alias: MFNormalVarDist
+
+    Parameters
+    ----------
+    initial_std: float
+        Initial standard deviation of the distribution.
     """
 
     def __init__(self, initial_std: float = 1.0) -> None:

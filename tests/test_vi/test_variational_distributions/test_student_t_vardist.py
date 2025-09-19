@@ -5,7 +5,7 @@ from pytest import mark
 from torch.distributions import StudentT
 
 from torch_bayesian.vi.utils import use_norm_constants
-from torch_bayesian.vi.variational_distributions import StudentTVarDist
+from torch_bayesian.vi.variational_distributions import MeanFieldStudentTVarDist
 
 
 @mark.parametrize("degrees_of_freedom", [1.0, 2.0, 3.0, 4.0])
@@ -14,7 +14,7 @@ def test_student_t_sample(degrees_of_freedom: float, device: torch.device) -> No
     mean = torch.randn((3, 4), device=device)
     std = torch.zeros_like(mean, device=device)
 
-    vardist = StudentTVarDist(degrees_of_freedom=degrees_of_freedom)
+    vardist = MeanFieldStudentTVarDist(degrees_of_freedom=degrees_of_freedom)
 
     sample = vardist._student_t_sample(mean, std)
     assert sample.shape == mean.shape
@@ -30,7 +30,7 @@ def test_student_t_sample(degrees_of_freedom: float, device: torch.device) -> No
 @mark.parametrize("degrees_of_freedom", [1.0, 2.0, 3.0, 4.0])
 def test_sample(degrees_of_freedom: float, device: torch.device) -> None:
     """Test StudentTVarDist.sample."""
-    vardist = StudentTVarDist(degrees_of_freedom=degrees_of_freedom)
+    vardist = MeanFieldStudentTVarDist(degrees_of_freedom=degrees_of_freedom)
     mean = torch.randn((3, 4), device=device)
     log_scale = torch.full_like(mean, -float("inf"), device=device)
     sample = vardist.sample(mean, log_scale)
@@ -53,7 +53,7 @@ def test_log_prob(
     norm_constants: bool, degrees_of_freedom: float, device: torch.device
 ) -> None:
     """Test StudentTVarDist.log_prob."""
-    vardist = StudentTVarDist(degrees_of_freedom=degrees_of_freedom)
+    vardist = MeanFieldStudentTVarDist(degrees_of_freedom=degrees_of_freedom)
     use_norm_constants(norm_constants)
 
     sample_shape = (3, 4)

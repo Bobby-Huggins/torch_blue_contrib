@@ -21,6 +21,8 @@ class MeanFieldNormalPredictiveDistribution(PredictiveDistribution):
     produces a loss related to MSE loss.
 
     The predictive parameters are the mean and standard deviation of the forecasts.
+
+    Alias: MFNormalPredDist
     """
 
     predictive_parameters = ("mean", "std")

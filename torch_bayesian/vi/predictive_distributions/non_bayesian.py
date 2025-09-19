@@ -16,6 +16,8 @@ class NonBayesianPredictiveDistribution(PredictiveDistribution):
     :class:`~.CategoricalPredictiveDistribution` and set
     :attr:`~torch_bayesian.vi.KullbackLeiblerLoss.heat` = 0.
 
+    Alias: NonBayesianPredDist
+
     Parameters
     ----------
     loss_type: str, default: "MSE"

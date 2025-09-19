@@ -26,6 +26,8 @@ class MeanFieldNormalPrior(Prior):
 
     The distribution parameters are "mean" and "log_std".
 
+    Alias: MFNormalPrior
+
     Parameters
     ----------
     mean: float, default: 0.0

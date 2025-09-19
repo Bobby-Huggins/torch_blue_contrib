@@ -18,6 +18,8 @@ class CategoricalPredictiveDistribution(PredictiveDistribution):
     :class:`~torch_bayesian.vi.AnalyticalKullbackLeiblerLoss` this distribution
     produces a loss related to cross-entropy loss.
 
+    Alias: CategoricalPredDist
+
     Parameters
     ----------
     input_type: str, default: "logits"

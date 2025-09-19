@@ -1,5 +1,7 @@
 """This module provides basic layers and loss functions for BNN-training with Variational Inference."""
 
+from . import predictive_distributions as pred_dists
+from . import variational_distributions as var_dists
 from .analytical_kl_loss import (
     AnalyticalKullbackLeiblerLoss,
     KullbackLeiblerModule,
@@ -45,4 +47,6 @@ __all__ = [
     "UniformNormalDivergence",
     "VIkwargs",
     "VIReturn",
+    "pred_dists",
+    "var_dists",
 ]

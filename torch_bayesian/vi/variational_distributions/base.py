@@ -83,6 +83,8 @@ class VariationalDistribution(metaclass=PostInitCallMeta):
         space and scaled with `default` + log(`scale`). The scale is 1 / sqrt(`fan_in`)
         for vectors and 1 / sqrt(3 * `fan_in`) for matrices.
 
+        Alias: VarDist
+
         Parameters
         ----------
         module: VIModule
