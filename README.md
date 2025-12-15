@@ -1,4 +1,4 @@
-# torch_blue - A PyTorch-like framework for Bayesian learning and uncertainty estimation
+
 
 `torch_blue` provides a simple way for non-expert users to implement and train Bayesian
 Neural Networks (BNNs). Currently, it only supports Variational Inference (VI), but will
